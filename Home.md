@@ -5,3 +5,8 @@ Welcome to the jacobhsu.github.io wiki!
 
 
 [NeeView](https://apps.microsoft.com/detail/9p24z53hc1jr?hl=zh-TW&gl=TW)
+
+
+## RSS
+
+[trendtube](https://trendtube.adaptivemind.tech/tools/youtube-trending-rss)
