@@ -9,4 +9,4 @@ Welcome to the jacobhsu.github.io wiki!
 
 ## RSS
 
-[trendtube](https://trendtube.adaptivemind.tech/tools/youtube-trending-rss)
+[trendtube](https://trendtube.adaptivemind.tech/tools/youtube-trending-rss) [taiwan.xml](https://trendtube.adaptivemind.tech/rss/taiwan.xml)
