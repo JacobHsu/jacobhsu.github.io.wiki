@@ -9,4 +9,7 @@ Welcome to the jacobhsu.github.io wiki!
 
 ## RSS
 
+[feedly](https://feedly.com/)  [inoreader](https://www.inoreader.com/dashboard)  
+[openrss](https://openrss.org/threads.com/@banini31)  
+
 [trendtube](https://trendtube.adaptivemind.tech/tools/youtube-trending-rss) [taiwan.xml](https://trendtube.adaptivemind.tech/rss/taiwan.xml)
