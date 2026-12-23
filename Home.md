@@ -17,3 +17,6 @@ Welcome to the jacobhsu.github.io wiki!
 ## supabase
 
 [Edge Functions](https://supabase.com/docs/guides/functions)
+
+## Web computer
+[box by Simular | Give your agents a computer](https://box.simular.ai/)
